@@ -1,21 +1,95 @@
-<!DOCTYPE html>
-<html>
 
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Website</title>
-  
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef1f6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 340px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 25px;
+        }
+
+        .content h1 {
+            color: #172554;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+        }
+    </style>
 </head>
 
 <body>
-  <h1>Hello World </h1>
-  
-  <p>This is a paragraph </p>
-  
-  
-  <img src="me.jpg">
-</body>
 
+    <div class="card">
+        <img src="img.jpg" alt="Profile Image">
+
+        <div class="content">
+            <h1>Welcome to My World</h1>
+
+            <p>
+                Creativity is intelligence having fun.
+                Explore my world, discover new ideas,
+                and let's build something amazing together.
+            </p>
+
+            <a href="#" class="button">Explore More</a>
+        </div>
+    </div>
+
+</body>
 </html>
